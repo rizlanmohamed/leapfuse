@@ -82,11 +82,11 @@ const DemoOrganizationTile = () => {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Try Langfuse Demo</CardTitle>
+        <CardTitle>Try Leapfuse Demo</CardTitle>
       </CardHeader>
       <CardContent>
-        We have built a Q&A chatbot that answers questions based on the Langfuse
-        Docs. Interact with it to see traces in Langfuse.
+        We have built a Q&A chatbot that answers questions based on the Leapfuse
+        Docs. Interact with it to see traces in Leapfuse.
       </CardContent>
       <CardFooter>
         <Button asChild variant="secondary">
