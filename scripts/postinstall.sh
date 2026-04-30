@@ -16,5 +16,10 @@ if [[ ! -f "scripts/agents/sync-agent-shims.mjs" ]]; then
   exit 0
 fi
 
+if [[ ! -f ".agents/config.json" ]]; then
+  echo "Skipping agent shim sync: .agents/config.json is not present in this install context."
+  exit 0
+fi
+
 pnpm run agents:sync
 pnpm run agents:check
